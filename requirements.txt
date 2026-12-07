@@ -34,7 +34,7 @@ testscenarios==0.7.0
 python-subunit==1.4.0
 
 chardet==7.7.0
-idna==3.20
+idna==3.21
 certifi==2026.11.20  # sentry-sdk
 urllib3==2.8.0
 
